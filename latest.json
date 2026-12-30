@@ -1,5 +1,10 @@
 {
-  "version": "0.0.11",
-  "title": "Dismiss soldiers, read what is new, and kings who fight along",
-  "url": "https://github.com/ImSAMazing/palmboom/releases/tag/v0.0.11"
+  "version": "0.0.12",
+  "title": "Update from the menu, and a volcano on the Island",
+  "url": "https://github.com/ImSAMazing/palmboom/releases/tag/v0.0.12",
+  "sums": {
+    "windows": "5e8e7c9e96c8f4627747732d32473b0a84e4bda85dc468131f5546177789cf32",
+    "linux": "82a365113153bafc0714e9b35c463eafa1ff1600bd8447569d6750e3856a2b66",
+    "macos": "6e6717327546d08d6727fec8b78009fd7915202b5e8093f68722c30dbe598fe0"
+  }
 }
