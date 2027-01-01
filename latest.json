@@ -1,10 +1,10 @@
 {
-  "version": "0.0.12",
-  "title": "Update from the menu, and a volcano on the Island",
-  "url": "https://github.com/ImSAMazing/palmboom/releases/tag/v0.0.12",
+  "version": "0.0.13",
+  "title": "Outposts, better sieges, a Hard that fights for iron, and Norwegian",
+  "url": "https://github.com/ImSAMazing/palmboom/releases/tag/v0.0.13",
   "sums": {
-    "windows": "5e8e7c9e96c8f4627747732d32473b0a84e4bda85dc468131f5546177789cf32",
-    "linux": "82a365113153bafc0714e9b35c463eafa1ff1600bd8447569d6750e3856a2b66",
-    "macos": "6e6717327546d08d6727fec8b78009fd7915202b5e8093f68722c30dbe598fe0"
+    "windows": "e3b14ff76f192c0aad103082d7d0df26f91662556aae3e54bb8d459ba39a1f45",
+    "linux": "409139ca4b7ccb1848b626a80bd82e6471ea2003f9e78fddd7cd67841bf34904",
+    "macos": "c66734c7bc3a4a6f5577032f3672350d35da9a09e2704f89c63722bdb2a875bb"
   }
 }
