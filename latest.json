@@ -1,10 +1,10 @@
 {
-  "version": "0.0.13",
-  "title": "Outposts, better sieges, a Hard that fights for iron, and Norwegian",
-  "url": "https://github.com/ImSAMazing/palmboom/releases/tag/v0.0.13",
+  "version": "0.0.14",
+  "title": "A dragon, couriers between friends, and tougher knights",
+  "url": "https://github.com/ImSAMazing/palmboom/releases/tag/v0.0.14",
   "sums": {
-    "windows": "e3b14ff76f192c0aad103082d7d0df26f91662556aae3e54bb8d459ba39a1f45",
-    "linux": "409139ca4b7ccb1848b626a80bd82e6471ea2003f9e78fddd7cd67841bf34904",
-    "macos": "c66734c7bc3a4a6f5577032f3672350d35da9a09e2704f89c63722bdb2a875bb"
+    "windows": "286aaaa22a5f2a58af7b6bd44d3375b9ad8666d2047853be2488f7b55f74eb2e",
+    "linux": "81591e87c58e1e87568f6ddbfaf957c8b20482bf1f236a5a2d3c613999195caa",
+    "macos": "45f9a1d6304e5b5c24655ffe8a2bd4ef9e15648a0803dae67ba7a87126393c68"
   }
 }
